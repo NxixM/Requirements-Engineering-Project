@@ -52,14 +52,14 @@ Students may want flexible, last-minute cancellations and detailed self-booking 
 *Note: Labelled as candidate requirements pending stakeholder investigation and validation.*
 
 **Functional Requirements:**
-* **FR01:** The system shall allow an authenticated student to view available appointment slots filtered by support service type and date.
-* **FR02:** The system shall allow an authenticated student to book an available support appointment slot and receive confirmation details.
-* **FR03:** The system shall prevent more than one student from booking the same advisor's time slot simultaneously.
-* **FR04:** The system shall allow a student or authorised staff member to cancel or reschedule an existing appointment, freeing the slot for other students.
+* The system shall allow an authenticated student to view available appointment slots filtered by support service type and date.
+* The system shall allow an authenticated student to book an available support appointment slot and receive confirmation details.
+* The system shall prevent more than one student from booking the same advisor's time slot simultaneously.
+* The system shall allow a student or authorised staff member to cancel or reschedule an existing appointment, freeing the slot for other students.
 
 **Non-Functional Requirements:**
-* **NFR01 (Privacy & Confidentiality):** The system shall ensure that a student's appointment history and optional booking reason are visible only to the student and authorised support staff assigned to that service.
-* **NFR02 (Usability & Accessibility):** The system shall provide a clear, accessible booking interface compliant with WCAG 2.2 AA guidelines so students with diverse accessibility needs can book support independently.
+* (Privacy & Confidentiality):** The system shall ensure that a student's appointment history and optional booking reason are visible only to the student and authorised support staff assigned to that service.
+  * (Usability & Accessibility):** The system shall provide a clear, accessible booking interface compliant with WCAG 2.2 AA guidelines so students with diverse accessibility needs can book support independently.
 
 ## 8. Requirement Surgery
 * **R1: "The system should be easy to use."**
